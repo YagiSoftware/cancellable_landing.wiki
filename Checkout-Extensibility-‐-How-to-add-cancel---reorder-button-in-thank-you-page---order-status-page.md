@@ -6,6 +6,7 @@ Before proceeding to add the widget, please make sure you have enabled the "Reor
 
 There's two widget available for this app, **Thank you page widget** and **Order status page widget** (both allow customer to cancel order). "Thank you page" is shown right after the customer places an order, "Order status page" is shown whenever the customer comes back to the order status page. (from order confirmation email etc)
 
+
 ## Thank you page widget
 
 To add the thank you page widget, go to your store settings > Checkout, and click "Customize" for the active Checkout profile. 
